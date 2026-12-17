@@ -1,0 +1,814 @@
+[----] Empezar
+[0002] Opciones
+[0003] Extras
+[0004] Récords
+[0006] Videos
+[0007] Música
+[0008] Así se hizo
+[0009] OPCIONES
+[000A] Control
+[000B] Pantalla
+[000C] Sonido
+[000D] Sí
+[000E] Idioma
+[000F] CONTROL
+[0010] Config. A
+[0011] Config. B
+[0012] Config. C
+[0013] SONIDO
+[0014] Música
+[0015] Efectos
+[0016] IDIOMA
+[0017] Francés
+[0018] Español
+[0019] Español
+[001A] Italiano
+[001E] Volver al juego
+[001F] Volver a la choza
+[0020] Opciones
+[0021] Salir del juego
+[0022] Reiniciar nivel
+[0023] Prehistoria
+[0024] Edad Media
+[0025] Edad Moderna
+[0026] Repetir tutorial
+[0027] Opciones
+[0028] EMPEZAR
+[0029] Récord:
+[002A] Vacío
+[002B] Ranura A
+[002C] Ranura B
+[002D] Ranura C
+[002E] CONTINUAR
+[002F] GUARDAR
+[0030] Récord:
+[0032] Puntos totales
+[0033] RÉCORD
+[0034] PUNTOS DEL NIVEL
+[0035] TABLA DE RÉCORDS
+[0036] Ir a la choza prehistórica
+[0037] Ir a la choza medieval
+[0038] Ir a la choza moderna
+[0039] Pulsa START para volver al juego
+[003C] PANTALLA
+[003D] Brillo
+[003E] Contraste
+[003F] 50 hercios
+[0040] 60 hercios
+[0041] Modo 16/9
+[0042] Modo 4/3
+[0043] Centrar imagen
+[0050] Nueva
+[0051] Continuar
+[0052] Borrar
+[0053] Opciones
+[005A] Sí
+[005B] No
+[005C] Continuar
+[005D] Reiniciar
+[0060] Créditos
+[0061] EXTRAS
+[0062] No
+[0064] Voces
+[0065] Alemán
+[006E] ASÍ SE HIZO
+[006F] CRÉDITOS
+[0070] Build : Davy
+[0071] Tiwak
+[0072] Ambiente
+[0073] Vibración
+[0078] MÚSICA
+[0079] ESTEPA
+[007A] BARRANCO FATAL
+[007B] MORDIDA HELADA
+[007C] PIES CALIENTES
+[007D] ¡TIMBER!
+[007E] PICO DEL PTERO
+[007F] RED BORAN
+[0080] CASTILLO
+[0081] CEMENTERIO
+[0082] TORRE DEL NIGROMANTE
+[0083] MÁQUINA INFERNAL
+[0084] NIGROMANTE
+[0085] CIUDAD
+[0086] CENTRO
+[0087] TREN
+[0088] AMO DE LAS MÁQUINAS
+[0089] PLATILLO DE ORGUS
+[008A] BATALLA FINAL CON ORGUS
+[00A0] RÉCORDS
+[00C8] Guardar
+[00C9] START
+[00CA] RÉCORD
+[0122] Confirmar
+[0123] Atrás
+[0124] Salir
+[0125] Elegir
+[0126] Guardar
+[0129] Pulsa START
+[012A] ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-!
+[012C] Bloques libres
+[012D] CONTROL
+[012E] El control está desconectado del puerto
+[012F] Aceptar
+[0130] Cancelar
+[0131] Continuar
+[0132] Vuelve a conectar el control al puerto
+[0133] Esta partida guardada
+[0134] parece estar dañada
+[0135] y no se puede usar.
+[0136] Pulsa [A] para continuar.
+[0137] y pulsa START para continuar.
+[015D] Se perderá tu progreso actual.
+[015E] CONFIRMAR
+[015F] ¿Reemplazar esta partida por una nueva?
+[0160] ¿Borrar esta partida?
+[0161] ¿Seguro que quieres salir?
+[0162] ¿Quieres volver a la choza?
+[0163] Disco lleno. ¿Ir al Panel (salir del juego)?
+[0164] Bloques que debes liberar:
+[0165] Guardando. ¡No apagues!
+[0166] Guardando partida. No apagues
+[0167] tu consola Xbox.
+[0168] Información
+[0169] Escribiendo en el disco...
+[016A] Empezando partida nueva...
+[016B] Esta ranura está vacía.
+[0191] Avanzar/ Subir
+[0192] Izquierda
+[0193] Derecha
+[0194] Retroceder/ Bajar
+[0195] Bomba
+[0196] Transformar
+[0197] Ataque/ Distancia
+[0198] Ataque/ Cercano
+[0199] Salto/ Doble salto
+[019A] Ayuda
+[019B] Cámara
+[019C] Pausa
+[01A4] Se perderá el progreso de este nivel.
+[01A5] ¿Seguro que quieres reiniciar?
+[01F2] Cargando...
+[01F5] Este ataque es mucho más potente.
+[01F6] Tork, destruye todos los muñecos de la aldea.
+[01F7] Pulsa  para usar tu ataque a distancia.
+[01F8] Mantén  para un ataque cargado.
+[01F9] Pulsa  dos veces para un doble salto.
+[01FA] No has destruido todos los muñecos.
+[01FB] Pulsa  varias veces al moverte para encadenar golpes.
+[01FC] Salta y golpea el gong para recordar tu camino.
+[01FD] ¡Una estatua de Yok! ¡Siempre son buenas!
+[01FE] Cristales... Yok te enseñará a usar su magia.
+[01FF] Cuidado con las estatuas de Orgus. ¡Son peligrosas!
+[0200] Ya estás listo, hijo mío. ¡Ve a buscar a Yok!
+[0201] Carga tu ataque a distancia para abrirte paso.
+[0202] Salta hacia la cuerda y deslízate.
+[0203] ¡Tork! ¡Que no escape ese hombre! ¡Síguelo!
+[0204] ¡Sigue corriendo! ¡Sigue la luz y no pares!
+[0205] Salta hacia la cuerda y sube para trepar.
+[0206] Mantén  para fijar varios enemigos. ¡Suelta para lanzar misiles!
+[0258] VIDEOS
+[0259] Introducción
+[025A] Conoce a Yok
+[025B] Medievo
+[025C] Tiempos modernos
+[025D] Amo de las máquinas
+[025E] Hacia Orgus
+[025F] Final
+[0260] Chile sagrado
+[0261] Mapa
+[0262] Primera piedra
+[0263] Ptiru
+[0264] Jefe Chile
+[0265] Persecución
+[0266] Cráter del volcán
+[0267] Tubo de hielo
+[0268] Descongelar a Ptiru
+[0269] Red Boran
+[026A] Terreno de Boran
+[026B] Segunda piedra
+[026C] Asalto al castillo
+[026D] Encuentro con Orgus
+[026E] Linterna
+[026F] Secreto de la linterna
+[0270] La linterna abre la puerta
+[0271] Orcos guardianes
+[0272] Puerta de la torre
+[0273] Orcos guardianes 2
+[0274] Tercera piedra
+[0275] Jefe nigromante
+[0276] Nigromante fase 1
+[0277] Nigromante fase 2
+[0278] Nigromante fase 3
+[0279] Fin del nigromante
+[027A] Yek
+[027B] Fin del tren
+[027C] Fin del centro
+[027D] Encuentro con el Amo
+[027E] Amo fase 1
+[027F] Amo fase 2
+[0280] Orgus se estrella
+[0281] Orgus: batalla final
+[02BC] CRÉDITOS
+[02BD] Productores
+[02BE] Directores de producción
+[02BF] Jefe de proyecto
+[02C0] Departamento de pruebas
+[02C1] Departamento de localización
+[02C2] Departamento legal
+[02C3] Director de marketing y editorial
+[02C4] Relaciones con la prensa
+[02C5] Departamento de ventas
+[02C6] Departamento de fabricación y compras
+[02C7] Diseño del juego
+[02C8] Dirección
+[02C9] Artista principal
+[02CA] Artistas
+[02CB] Programación
+[02CC] Diseño de niveles
+[02CD] Sonido y música
+[0384] Falta texto
+[0385] ESTEPA
+[0386] BARRANCO FATAL
+[0387] MORDIDA HELADA
+[0388] REY MAMUT
+[0389] PIES CALIENTES
+[038A] ¡TIMBER!
+[038B] JEFE CHILE
+[038C] RED BORAN
+[038D] RED BORAN
+[038E] FIESTA SCOLO
+[038F] FIESTA YETI
+[0390] CASTILLO SITIADO
+[0391] MÁQUINA INFERNAL
+[0392] REINO DE LA MUERTE
+[0393] ORCOS GUARDIANES
+[0394] REINO DE LA MUERTE
+[0395] NIGROMANTE
+[0396] NIGROMANTE
+[0397] FIESTA ARMADILLO
+[0398] CIUDAD
+[0399] CENTRO
+[039A] TREN
+[039B] AMO DE LAS MÁQUINAS
+[039C] AMO DE LAS MÁQUINAS
+[039D] FIESTA ARDILLA
+[039E] ORGUS
+[039F] ORGUS
+[0AF0] Valle polvoriento
+[0AF1] Río mortal
+[0AF2] Aldea colgante
+[0AF3] Bosque gigante
+[0AF4] Jefe Chile
+[0AF5] Avalanchas
+[0AF6] Monstruos marinos
+[0AF7] Rey Mamut
+[0AF8] Encuentro de lava
+[0AF9] Corazón del volcán
+[0AFA] Pico del ptero
+[0AFB] Lago lunar
+[0AFC] Murallas
+[0AFD] Patio de los orcos
+[0AFE] Cementerio
+[0AFF] Orcos guardianes
+[0B00] Ruinas lluviosas
+[0B01] Puentes altos
+[0B02] Gárgolas
+[0B03] Sombra gigante
+[0B04] El nigromante
+[0B05] Mar de tuberías
+[0B06] Paneles de vidrio
+[0B07] Zona industrial
+[0B08] Callejón sin salida
+[0B09] Huida de la ciudad
+[0B0A] Campiña
+[0B0B] Corazón de la fábrica
+[0B0C] La cúpula
+[0B0D] Conflicto final
+[0B0E] Torre destruida
+[0B54] @
+[0B55] ¡Corre a la choza de Yok lo más rápido que puedas!
+[0B58] Huye del Rey Mamut, guardián del ptero congelado.
+[0B5B] Este es el chile sagrado, custodiado por el Jefe Chile. El ptero congelado lo necesita para renacer.
+[0B5D] Aún no es tarde para rendirte.
+[0B5E] Rebota los Scolos hacia los dinosaurios para alimentarlos.
+[0B5F] Ataca los blancos y lánzalos hacia atrás.
+[0B63] Derrota a los orcos guardianes.
+[0B64] Llega a lo alto de la torre.
+[0B66] Sombra de peligro.
+[0B67] Usa tu ataque de rebote para golpear los ojos.
+[0B6C] Derrota al Amo de las máquinas.
+[0B6D] Ataca los helicópteros y soltarán bombas.
+[0B6F] Derrota a Orgus y libera a tu padre.
+[0B70] Este es el chile sagrado, custodiado por el Jefe Chile. El ptero congelado lo necesita para renacer.
+[0B71] ¡¡¡Muaguajaa!!! Te aplasto.
+[0B72] Cuerno de Tork, bonito trofeo para chimenea.
+[0B73] Pobre mortal.
+[0B74] Enfrenta al captor de tu padre.
+[0B75] El Jefe Chile custodia el chile sagrado.
+[0B76] El pterodáctilo congelado lo necesita para renacer.
+[0B77] Destruye la planta y sus máquinas para
+[0B78] sacar al Amo de su guarida.
+[0B79] Necesitarás un mapa para cruzar el bosque.
+[0B7A] ¡Lo tiene un Hombre Azul oculto en el cañón!
+[0B7B] El Rey Mamut custodia al pterodáctilo congelado.
+[0B7C] Cuando reviva, te llevará hasta Red Boran.
+[0B7D] En el volcán hay una Piedra de Lava. Ella
+[0B7E] derretirá el hielo que atrapa al pterodáctilo.
+[0B7F] Vuela en tu pterodáctilo y combate a Red Boran.
+[0B80] ¡Él tiene la Piedra del Tiempo que buscas!
+[0B81] Tu padre está preso en el castillo.
+[0B82] Ábrete paso entre los orcos para salvarlo.
+[0B83] La Máquina Infernal intentará cerrarte el paso.
+[0B84] Consigue la linterna que juró proteger.
+[0B85] Cruza el cementerio y derrota a los
+[0B86] orcos guardianes que protegen la torre.
+[0B87] Primero derrota al espíritu del nigromante
+[0B88] y después al propio nigromante.
+[0B89] Atraviesa la ciudad. Debes encontrar
+[0B8A] el mapa hacia el Amo de las máquinas.
+[0B8B] Huye del centro y busca a
+[0B8C] Yok para obtener la información.
+[0B8D] Trepa por los vagones hasta la locomotora.
+[0B8E] Las piezas que necesitas están al frente.
+[0B8F] Prepárate para combinar todos tus poderes
+[0B90] y derrota a Orgus para liberar a tu padre.
+[0B91] ¡Despiértalos con tus boleadoras si se duermen!
+[0B92] ¡Golpea hasta que los nativos se den un chapuzón!
+[0B93] ¡Solo cuentan los golpes con los ojos abiertos!
+[0B94] Tira las bombas por el borde de la plataforma.
+[0C1C] BIEN
+[0C1D] GENIAL
+[0C1E] EXCELENTE
+[0C1F] INCREÍBLE
+[0C20] ASOMBROSO
+[0C26] ¡VAMOS!
+[0C27] SIGUIENTE NIVEL
+[0C28] ¡DATE PRISA!
+[0C29] SE ACABÓ EL TIEMPO
+[0C80] TABLA DE RÉCORDS
+[0C81] EXTRA A LOS
+[0C82] PUNTOS
+[0CE4] ELEGIR NIVEL EXTRA
+[0CE5] SE ABRE CON
+[0CE6] RÉCORDS
+[0D48] Inicio del nivel
+[0D49] Punto medio
+[0D4A] Reiniciar
+[0D4B] Continuar
+[0D4C] Empezar
+[0DAC] PUNTOS EXTRA
+[0DAD] VIDAS PERDIDAS
+[0DAE] ¡NIVEL EXTRA ABIERTO!
+[0DAF] MULTIPLICADOR
+[0DB0] SIN EXTRA...
+[0DB1] QUEDAN...
+[0DB2] ¡PERFECTO!
+[0E10] Tork fue diseñado y desarrollado por Tiwak
+[0E11]  
+[0E12] Productor ejecutivo
+[0E13] Le Tensorer Yann
+[0E14]  
+[0E15] Jefe de arte
+[0E16] Alessandri Jean-Christophe
+[0E17] Jefe de tecnología
+[0E18] Vaisse Alexis
+[0E19] Jefe de diseño de juego
+[0E1A] Pic Christophe
+[0E1B] Jefe de diseño de personajes
+[0E1C] Capdeferro Denis
+[0E1D] Jefe de cinemáticas
+[0E1E] Lehiany Gérard
+[0E1F] Jefe de animación
+[0E20] Le Guellaut Laurent
+[0E21] Jefes de programación
+[0E22] Le Tensorer Yann
+[0E23] Odero Fabrice
+[0E24]  
+[0E25] Productor
+[0E26] Bayle Philippe
+[0E27] Productor asociado
+[0E28] Debock Anthony
+[0E29]  
+[0E2A] Programación principal
+[0E2B] Tanter Olivier
+[0E2C] Garcia de las Bayonas Frédéric
+[0E2D] Dorme Guillaume
+[0E2E] Couratin Benjamin
+[0E2F]  
+[0E30] Programación
+[0E31] Peri Nicolas
+[0E32] Petit Olivier
+[0E33] Poeymirou Yvan
+[0E34] Montillet Denis
+[0E35] Souchet Guillaume
+[0E36] Goutal Sébastien
+[0E37] Caradec Emmanuel
+[0E38] Killian Romain
+[0E39]  
+[0E3A] Diseño de juego
+[0E3B] Matouba Gilles
+[0E3C] Claverie Frédéric
+[0E3D]  
+[0E3E] Jefe de diseño de niveles
+[0E3F] Pic Christophe
+[0E40] Diseño de niveles
+[0E41] Matouba Gilles
+[0E42] Clavel Gilles
+[0E43] Simonin Frédéric
+[0E44] Claverie Frédéric
+[0E45] Petitmangin Romain
+[0E46]  
+[0E47] Animación
+[0E48] Rivière Nicolas
+[0E49] Rose Stéphane
+[0E4A] De Menou Jérôme
+[0E4B]  
+[0E4C] Artistas de entornos
+[0E4D] Alessandri Jean-Christophe
+[0E4E] Jarre Emmanuel
+[0E4F] Toton Cédric
+[0E50] Cros Jérôme
+[0E51] Schmitt Cédric
+[0E52] Nourry Félicien
+[0E53]  
+[0E54] Artistas de efectos
+[0E55] Toton Cédric
+[0E56] de Menou Jérôme
+[0E57]  
+[0E58] Modelado de personajes
+[0E59] Capdeferro Denis
+[0E5A] de Menou Jérôme
+[0E5B] Fernez Antoine
+[0E5C] Berthet Borhan
+[0E5D]  
+[0E5E] Jefe de diseño de sonido
+[0E5F] Lehiany Gérard
+[0E60] Diseño de sonido
+[0E61] Pic Stéphane
+[0E62]  
+[0E63] Historia
+[0E64] Capdeferro Denis
+[0E65] Lehiany Gérard
+[0E66] Guion gráfico
+[0E67] Archer Philippe
+[0E68]  
+[0E69] Jefe de pruebas
+[0E6A] Chadwick Davy
+[0E6B]  
+[0E6C] Coproductora
+[0E6D] Hartley Louise
+[0E6E] Productora asociada adicional
+[0E6F] Le Tensorer Laurence
+[0E70]  
+[0E71] Programación adicional
+[0E72] Zucchini Gilles
+[0E73] Bouvier Pascal
+[0E74] Nouguier Christophe
+[0E75] Dessendier Emmanuel
+[0E76] Capin Ivan
+[0E77] Terrissol Guillaume
+[0E78] Dumas Olivier
+[0E79] Richard Nicolas
+[0E7A] Tolmos Alexandre
+[0E7B] Pic Stéphane
+[0E7C] Diaz Olivier
+[0E7D]  
+[0E7E] Arte adicional
+[0E7F] Marcouly Florence
+[0E80] Collombel Vincent
+[0E81] Claverie Frédéric
+[0E82] Archer Philippe
+[0E83] Diseño de niveles adicional
+[0E84] Calvo Platero Antoine
+[0E85] Ferrer Jean-Olivier
+[0E86] Animación adicional
+[0E87] Vindolet Philippe
+[0E88]  
+[0E89] Pruebas adicionales
+[0E8A] Ducerf Jean-Claude
+[0E8B]  
+[0E8C] Agradecimientos especiales
+[0E8D] Dave Hasle
+[0E8E] Laurence Le Tensorer
+[0E8F] Vivien Maisonneuve
+[0E90]  
+[0E91] Otros agradecimientos
+[0E92] Scott Amis
+[0E93] Andrew Flavell
+[0E94] Chris Hind
+[0E95] Sebastien Motte
+[0E96] Adam Waalkes
+[0E97] Sylvain Chapuis
+[0E98] Karine Chorro
+[0E99]  
+[0E9A] Recursos de audio de
+[0E9B] Innerwaves
+[0E9C]  
+[0E9D] Editor: Ubisoft Entertainment
+[0E9E]  
+[0E9F] Presidente y director general
+[0EA0] Yves Guillemot
+[0EA1]  
+[0EA2] Presidente en EE. UU.
+[0EA3] Laurent Detoc
+[0EA4]  
+[0EA5] Director de producción internacional
+[0EA6] Christine Burgess-Quemard
+[0EA7]  
+[0EA8] Director de contenido internacional
+[0EA9] Serge Hascoët
+[0EAA]  
+[0EAB] Supervisora de estudios
+[0EAC] Anne Blondel Jouin
+[0EAD]  
+[0EAE] Directora de marketing editorial
+[0EAF] Laurence Buisson-Nollent
+[0EB0]  
+[0EB1] MARKETING EE. UU.
+[0EB2]  
+[0EB3] Vicepresidente de marketing
+[0EB4] Tony Kee
+[0EB5]  
+[0EB6] Directora de gestión de marca
+[0EB7] Karen Conroe
+[0EB8]  
+[0EB9] Jefa de marca
+[0EBA] Sarah Berridge
+[0EBB]  
+[0EBC] Jefa de prensa
+[0EBD] Carol Quito
+[0EBE]  
+[0EBF] Jefe mundial de pruebas
+[0EC0] Eric Tremblay
+[0EC1]  
+[0EC2] Jefa de sonido y video
+[0EC3] Karen Vernimmen
+[0EC4] Jefe de proyecto de voces
+[0EC5] Loic Jacolin
+[0EC6] Posproducción de voces
+[0EC7] Manu Bachet
+[0EC8]  
+[0EC9] Corrección y dirección de actores
+[0ECA] Eddie Crew
+[0ECB]  
+[0ECC] Reparto de voces
+[0ECD] Eddie Crew
+[0ECE] Steve Croce
+[0ECF] Barbara Scaff
+[0ED0] Mike Marshall
+[0ED1] Christian Erikson
+[0ED2]  
+[0ED3] Otros colaboradores:
+[0ED4]  
+[0ED5] Vicepresidente editorial
+[0ED6] Jay Cohen
+[0ED7]  
+[0ED8] Director de desarrollo de negocios
+[0ED9] y planificación de producción
+[0EDA] James Regan
+[0EDB]  
+[0EDC] Coordinador de producción
+[0EDD] Tim Ernst
+[0EDE]  
+[0EDF]  
+[0EE0]  
+[0EE1]  
+[0EE2]  
+[0EE3]  
+[0EE4]  
+[0EE5]  
+[0EE6]  
+[0FA0] ¡Nooo, mi chile sagrado! ¡¡No es tuyo!!
+[0FA1] ¡¡¡Ja ja jaja!!! ¡Pierdes!
+[0FA2] ¡¡Me las pagarás!!
+[0FA3] ¡Basta o te haré a la parrilla!
+[0FA4] ¿¡Cómo osas lastimarlos!?
+[0FA5] ¡¡No toques a mis bebés o te mato!!
+[0FA6] ¡¡Acércate si te atreves!!
+[0FA7] ¡¡¡Jajaja!!! ¡¡Cuidado!!
+[0FA8] ¡Joven tonto!
+[0FA9] ¡Eres ridículo!
+[0FAA] ¡¡¡¡Sigues aquí!!!!
+[0FAB] YAAOUUHHH
+[0FAC] ¡Eh, cálmate, Rhhâââ!!!
+[0FAD] ¿¡Voy muy rápido para ti!?
+[0FAE] Pierdes el tiempo. ¡No puedes vencerme!
+[0FAF] Se acabó el juego, vamos en serio.
+[0FB0] ¿Qué? ¡¡No es posible!!
+[0FB1] Nadie sobrevive a mis bumeranes explosivos... ¡¡Ja ja ja!!
+[0FB2] Eres valiente, niño, disfrutaré esta victoria.
+[0FB3] Has sido valiente, muchachito...
+[0FB4] Mogha, Moghaaa!,,, MoghHAHHAAAAAAAAAAAAa
+[0FB5] ¡¡¡Muaguajaa!!!
+[0FB6] Uf... ¿¡Cómo te atreves!?
+[0FB7] ¡¡Deja de romper mi máquina o lo lamentarás!!
+[0FB8] ¡Ataque en masa!
+[0FB9] ¡MUEEEEEEEEEEEEEERE!
+[0FBA] ¡¡Rodillo-aplastante... Vaaaaaaaaamos!!
+[0FBB] ¡¡¡Retirada!!!
+[0FBC] ¡Bombas! ¡¡Bombas!!
+[0FBD] ¡Ataque-choque!
+[0FBE] ¡Nadie vence a los Grandes Hermanos!
+[0FBF] ¡Huye, Ghorgo, huye y avisa al amo!
+[0FC0] ¡Vamos, hermano, hazlo polvo!
+[0FC1] YYYAAAaaaahhhh!
+[0FC2] ¡Por el amo!
+[0FC3] Bien... Orgus estará contento.
+[0FC4] Mortal inocente, ¡esto es solo el comienzo!
+[0FC5] ¡¡No me dejas opción!!
+[0FC6] Nooooooo...
+[0FC7] ¿Vienes a jugar? Pagarás tu imprudencia.
+[0FC8] ¡Serás arrojado al abismo!
+[0FC9] ¡¡Nadie sobrevive a los poderes del nigromante!!
+[0FCA] ¡Mis gárgolas son demasiado para ti!
+[0FCB] RRhhhââââââââââ!!!!
+[0FCC] Soy el Amo de las máquinas, fiel a Orgus.
+[0FCD] Ríndete mientras puedas, primate miserable.
+[0FCE] ¡¡Este lugar será tu prisión!!
+[0FCF] ¡¡Detén esto!!
+[0FD0] ¡¡Quedarás hecho chatarra!!
+[0FD1] ¡¡Cobarde, no se ataca por la espalda!!
+[0FD2] ¿Cómo venciste TÚ al nigromante y a Red Boran?
+[0FD3] ¡¡No, nooo, nooooooo!!
+[0FD4] Duele, ¿¡verdad!?
+[0FD5] ¡Ja ja! ¡¡Mala elección!! ¡Un primate como tú jamás me vencerá!
+[0FD6] ¿¿Pero qué??... Es tu día de suerte...
+[0FD7] ¡¡¡Yok debió enseñarte a convertirte en 'comadreja'!!!
+[0FD8] ¡¡Ja ja!! ¡Ataca cuanto quieras! ¡No siento nada!
+[1388] Aprenderás a ser todavía más poderoso.
+[1389] Destruye los muñecos para llenar tu medidor de furia.
+[138A] Bien, ahora pulsa  para transformarte.
+[138B] Lanza una onda de ataque con 
+[138C] Pulsa  para golpear.
+[138D] Mantén  para potenciar tu onda
+[138E] Junta 50 cristales para cargar un Estallido Bestial
+[138F] Muy bien. Ve al centro y aprieta los dos gatillos a la vez.
+[1390] Mantén  para volver a ser Tork.
+[1391] Ahora verás lo destructivo que puede ser un Yeti.
+[1392] Fin de la 5.ª lección de Yeti
+[1393] Inicio de la 6.ª lección de Yeti
+[1394] Fin de la 6.ª lección de Yeti
+[139B] ¡Aprovecha el increíble poder del Yeti!
+[139C] Pulsa  para dar zarpazos.
+[139D] Mantén  para encadenar ataques y rebotar en enemigos.
+[139E] Pulsa  para dar zarpazos.
+[13A6] Fin de la 1.ª lección de Armadillo
+[13A7] Fin de la 2.ª lección de Armadillo
+[13AF] ¡Aprovecha el increíble poder del Armadillo!
+[13B0] Pulsa  para girar y atacar con la cola.
+[13B1] Lanza torpedos con  y atraviesa a tus enemigos.
+[13B2] Pulsa  para girar y atacar con la cola.
+[13BA] Fin de la 1.ª lección de Ardilla
+[13BB] Fin de la 2.ª lección de Ardilla
+[13C3] ¡Aprovecha el increíble poder de la Ardilla!
+[13C4] ¡Tu furia no está llena!
+[13C5] Salta y usa tus boleadoras con  para colgarte de la cuerda.
+[13C6] Junta 50 cristales para obtener un 'Estallido Animal'.
+[13C7] Aprieta los dos gatillos a la vez para un 'Estallido Animal'.
+[13C8] ¡Reúne las piezas del talismán para usar sus poderes!
+[13C9] Si te tienen en la mira, ¡usa los gatillos para esquivar misiles!
+[13CA] ¡Mantén  para apuntar a tus enemigos!
+[157C] ¡Rápido, Tork! ¡Llega al pico de Yok!
+[1586] Pulsa  para saltar.
+[1587] Pulsa  dos veces para un doble salto.
+[1588] Pulsa  varias veces al moverte para enlazar golpes.
+[1589] Cristales... Yok te enseñará a    usar su magia.
+[158A] ¡Una estatua de Yok! ¡Siempre son buenas!
+[158B] Cuidado con las estatuas de Orgus. ¡Son peligrosas!
+[158C] Cuidado con las estatuas Bad Boom;     ¡explotan al golpearlas!
+[158D] Mantén  para cargar tu ataque a distancia.
+[158E] Salta y golpea el gong para validar tu punto de control.
+[158F] ¡Golpea las estatuas de Tork para ganar una vida!
+[1590] Pulsa  para un ataque a distancia.
+[1770] Yok: ¡Sí, es asombroso!
+[1771] Yok: Solo hay que invertir las polaridades...
+[1772] Yok: ... para canalizar la magia sobrenatural y...
+[1773] Yok: ... ¡Ah, Tork! ¡Te presento a Yek!
+[1774] Yek: Saludos, jovencito.
+[1775] Yok: Este soy ''yo'' del futuro, ¡un verdadero genio!
+[1776] Yek: ¡Ah, eres muy amable!
+[1777] Tork: ¿Tu ''yo'' del futuro?
+[1778] Yok: ¡Sí! Yek conoce la forma
+[1779] Yok: de llegar al Amo de las máquinas.
+[177A] Yek: Jovencito, ¡¡ella es Catherine!!
+[177B] Tork: ¿Funciona?
+[177C] Yek: Sí, pero te harán falta unas piezas...
+[177D] Yek: ... un Nódulo Compilador de Tren...
+[177E] Yek: ... y un Código de Maquinista para arrancarlo.
+[177F] Tork: No hay problema.
+[1780] Yek: Tork, hallarás la guarida del Amo
+[1781] Yek: ... de las máquinas muy lejos, tras las
+[1782] Yek: ... montañas heladas, en el calor de los volcanes.
+[1783] Yek: ... ¡Encuéntralo... y derrótalo!
+[1784] Yok: Esta linterna te permitirá entrar en la
+[1785] Yok: ... guarida del mago oscuro. El nigromante.
+[1786] Yok: Lo protegen dos hermanos orcos...
+[1787] Yok: ... a quienes crio desde pequeños.
+[1788] Yok: Son muy peligrosos... Ten cuidado, Tork.
+[1789] Orgus: Todo va según lo planeado.
+[178A] Orgus: Bargh, amigo mío. Es hora de que...
+[178B] Orgus: ... ¡dejemos esta era!
+[178C] Bargh: ¡¡No, Tork!! ¡¡Huye!!
+[178D] Tork: ¡¡GrrrrrrrrrrrrrRRRRHHAAAA!!
+[178E] Orgus: ¡¡Fuuush!!
+[178F] Tork: ¡¡¡¡¡¡YOOOOOOOOOK!!!!!!
+[1790] Yok: ¿Mmmmm?
+[1791] Tork: ¡Yok! ¡¡Han secuestrado a mi padre!!
+[1792] Yok: ¿Qué? ¿Cómo? ¿Dónde? ¿Quién?
+[1793] Tork: Destruyeron nuestra aldea...
+[1794] Tork: ... ¡¡un hombrecito con una gran máscara de T-Rex!!
+[1795] Yok: ¡¡¡ORGUS!!!
+[1796] Yok: ¡Ese enano malvado!
+[1797] Yok: Capturaron a tu padre por sus poderes mágicos.
+[1798] Tork: Pero, ¿y mi padre? ¿¡Qué hacemos!?
+[1799] Yok: Nos escondemos
+[179A] Tork: ¿¡Escondernos!?
+[179B] Yok: Tú también tienes ese poder, Tork.
+[179C] Yok: Orgus quizá intente secuestrarte a ti también.
+[179D] Yok: ¡¡Debes aprender a controlar tus poderes!!
+[179E] Yok: Sin Bargh, nadie puede desafiar a Orgus...
+[179F] Yok: ... nadie, excepto tú, Tork.
+[17A0] Nigromante: Está despertando, amo Orgus...
+[17A1] Orgus: Nozgouloum boutrilaak zagreem
+[17A2] Nigromante: A mi amo le alegra verte sano...
+[17A3] Nigromante: ... te necesita en plena forma...
+[17A4] Nigromante: ... ¡para usar tus poderes!
+[17A5] Bargh: ¡¡RRRAAARRGGGHHH!! ¡¡¡Tork te detendrá!!!
+[17A6] Orgus: ¡Betrou nezaguem!
+[17A7] Orgus: Primate estúpido...
+[17A8] Nigromante: Mi amo está furioso con Tork porque...
+[17A9] Nigromante: ... se ha llevado la Piedra Temporal...
+[17AA] Nigromante: ... de Red Boran.
+[17AB] Nigromante: ... Ya quiero desafiar a tu hijo...
+[17AC] Nigromante/Yok: Verás, esta piedra permite a su dueño...
+[17AD] Nigromante/Yok: ... ¡viajar a través de las eras!
+[17AE] Yok: Y cada era que visitemos...
+[17AF] Yok: ... ¡desarrollará tu poder de transformación!
+[17B0] Tork: ¡Genial! ¿En qué me convertiré ahora?
+[17B1] Yok: Luego, Tork. Ahora apártate... y observa....
+[17B2] Tork: ¡Sí!
+[17B3] Orgus: ¡Noooooooooo!
+[17B4] Amo de las máquinas: Sí, amo, el chico venció al nigromante...
+[17B5] Amo de las máquinas: ... y tomó tu segunda Piedra del Tiempo.
+[17B6] Orgus: Mmm, eso no es lo más importante, lo más importante...
+[17B7] Tork: ... ¡¡¡es recuperar a mi padre!!!
+[17B8] Yok: Así es, Tork. Pero también es una nueva transformación...
+[17B9] Yok: ... ¡y un paso más para vencer a Orgus!
+[17BA] Orgus: ... Y cuando lo tengamos...
+[17BB] Orgus: ... nada podrá detenernos.
+[17BC] Amo de las máquinas: Amo, ¡¡¡es usted un genio!!!
+[17BD] Amo de las máquinas: Ya quiero...
+[17BE] Amo de las máquinas: ... ¡¡¡aplastar a este niño!!!
+[17BF] Tork: ¡¡¡¡¡ORGUUUUUUS!!!!!
+[17C0] Orgus: ¡Perdedor!
+[17C1] Tork: ¡Orgus!
+[17C2] Orgus: Debo agradecerte, niño, has sido de gran ayuda.
+[17C3] Orgus: No necesito pelear contigo ahora que me trajiste...
+[17C4] Orgus: ... el Platillo Volador, ¡y aún tengo a tu padre!
+[17C5] Tork: ¡¡Yok!!
+[17C6] Yok: Orgus...
+[17C7] Yok: ... Tiene a Bargh y robó el Platillo Volador
+[17C8] Yok: Sin el platillo quedamos atrapados en esta era...
+[17C9] Yok: ... y Orgus ha ganado.
+[17CA] Yok: ... ¡No, Tork... no! ¡¡Detente!!
+[17CB] Yok: ... Duplicación temporal...
+[17CC] Yok: Mmm, controlas tu poder tan bien como tu padre.
+[17CD] Yok: Buen comienzo, pero necesitarás 4 objetos...
+[17CE] Yok: ... antes de enfrentar a tu enemigo.
+[17CF] Yok: Red Boran.
+[17D0] Yok: Se esconde en lo alto de las montañas.
+[17D1] Yok: Enviará a sus secuaces...
+[17D2] Yok: ... y hará de todo para detenerte.
+[17D3] Tork: ¿Es él quien tiene a mi padre?
+[17D4] Yok: No, Tork, pero te llevará hasta él...
+[17D5] Tork: ¡¡No hay tiempo que perder!!
+[17D6] Yok: ¡¡Buen trabajo, Tork!!
+[17D7] Yok: Ahora, a descongelar al ptero.
+[17D8] Yok: Primero, usa la Piedra de Lava...
+[17D9] Yok: ... para derretir el hielo.
+[17DA] Yok: ¡Eh! ¡Eso no es para ti!
+[17DB] Yok: Vaya, ¡¡ahora se ve bien!!
+[17DC] Yok: ¡Mira, Tork! Es un castillo sitiado.
+[17DD] Yok: Necesitamos algo de allí.
+[17DE] Yok: ¡Mira! ¿Ves la linterna en esa máquina?
+[17DF] Tork: ¡Eh! ¡¡Ese es mi papá!!
+[17E0] Yok: ¿Qué? ¿¡Tork!? ¡¡¡Espera!!!
+[17E1] Yok: Tork, conozco al hombre que tiene a tu padre.
+[17E2] Yok: ¡Hace mucho llegamos aquí en esto!...
+[17E3] Yok: ... Este Platillo Volador nos ayuda a
+[17E4] Yok: ... viajar por las eras con las piedras. De hecho, yo...
+[17E5] Tork: ¿Qué?
+[17E6] Yok: ¿Y no había rastro del Mago Negro?
+[17E7] Yok: Entonces dejó su Piedra del Tiempo sin vigilar...
+[17E8] Yok: ... ¡Oh, no!
+[1B59] Tu Xbox no tiene bloques libres suficientes para crear
+[1B5A] una partida nueva. Debes liberar
+[1B5B] más bloques.
+[1B5C] Pulsa [A] para continuar sin guardar
+[1B5D] Hay un problema con el disco que usas
+[1B5E] Puede estar sucio o dañado.
+[1B5F] Partida dañada
+[1B62] Ese nombre ya está en uso
+[1B63] Elige otro nombre
+[1B64] o [B] para liberar más bloques.

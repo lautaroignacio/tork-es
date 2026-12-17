@@ -1,0 +1,19 @@
+Tork: Prehistoric Punk (Xbox, USA) - Parche al español, v0.1 beta
+
+No incluye el juego. Se necesita una copia propia en formato ISO.
+
+Requisitos (Windows):
+  1. Python 3
+  2. extract-xiso.exe  (https://github.com/XboxDev/extract-xiso/releases)
+  3. xdelta3.exe       (https://github.com/jmacd/xdelta-gpl/releases ; renombrarlo a xdelta3.exe)
+Copiar los dos .exe en esta carpeta.
+
+Uso: arrastrar el ISO original sobre APLICAR.bat.
+Se crea Juego_ES.iso junto al original. El original no se modifica.
+Hace falta espacio libre equivalente a unas tres veces el tamaño del ISO.
+
+IMPORTANTE - caché del emulador:
+El juego guarda una copia de sus archivos .big en el disco duro virtual y sigue usándola.
+Si ya jugaste la versión en inglés, vas a ver las imágenes viejas hasta limpiar esa caché.
+  xbased: Settings > System > activar "Clear game cache" (al iniciar).
+  xemu: usar un disco duro virtual nuevo, o borrar las particiones de caché.
